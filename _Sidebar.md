@@ -17,6 +17,7 @@
 - [Money and fairness](15-Money-and-Fairness)
 
 **Race**
+- [Registration and race office](17-Race-Office)
 - [Race format](08-Race-Format)
 - [Race day runbook](09-Race-Day-Runbook)
 - [Documenting the boats](16-Documenting-the-Boats)

@@ -10,8 +10,8 @@ A Rabenregatta needs about **12 weeks** of relaxed planning. A small team of 3‚Ä
 | **Creek & safety** | Venue, permissions, safety concept, equipment |
 | **Workshops** | Build sessions, Euroboxes, tools, material collection |
 | **Outreach & sponsors** | Posters, press, schools, clubs, social media, sponsors and their chicanes |
-| **Race office** | Registrations, start numbers, boat register, heat plan, times, audience vote, results, prizes |
-| **Photos** | Photo station at check-in, pictures during the race, archive. See [Documenting the boats](16-Documenting-the-Boats) |
+| **Race office** | Registrations, start numbers, boat register (= race order), calling heats, times, audience vote, results, prizes |
+| **Photos** | Photo station at registration, pictures during the race, archive. See [Documenting the boats](16-Documenting-the-Boats) |
 
 One person can hold several roles.
 
@@ -24,14 +24,15 @@ One person can hold several roles.
 - [ ] Pick a date and a rain date. Avoid school holidays and other village events.
 - [ ] Draft a budget. See [budget template](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/budget.md).
 - [ ] Find partners: school, kindergarten, fire brigade, sports club, local history club, carpenter.
-- [ ] Make a list of local businesses to ask as **sponsors**. See [Sponsors and chicanes](14-Sponsors-and-Chicanes).
+- [ ] Make a list of local businesses to ask as **sponsors**, and visit them now. See [Sponsors and chicanes](14-Sponsors-and-Chicanes).
+- [ ] Aim to have the **prize catalogue** with all win conditions ready before the first announcement. Ideally, start even earlier: **prizes should be known months ahead**.
 
 ### 10 weeks before
 
 - [ ] Talk to the landowner, the municipality and, if needed, the water and nature authorities. See [Safety and nature](04-Safety-and-Nature).
 - [ ] Clarify insurance (municipality, club insurance or event insurance).
 - [ ] Adapt the [rules](https://github.com/Pixeldieb/Rabenregatta/blob/main/rules/official-rules.md) to your creek.
-- [ ] **Visit sponsors in person.** Agree on prize, chicane and win condition. See [sponsor sheet](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/sponsor-sheet.md) and [letter to businesses](https://github.com/Pixeldieb/Rabenregatta/blob/main/marketing/letter-to-businesses.md).
+- [ ] **Confirm all sponsors.** Agree on prize, chicane and win condition. See [sponsor sheet](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/sponsor-sheet.md) and [letter to businesses](https://github.com/Pixeldieb/Rabenregatta/blob/main/marketing/letter-to-businesses.md).
 - [ ] Agree with an **ice cream vendor** on a price per voucher. See [Money and fairness](15-Money-and-Fairness).
 - [ ] Optional duck race: ask the municipality whether the lottery needs a permit.
 
@@ -40,14 +41,13 @@ One person can hold several roles.
 - [ ] Start the **material collection**: set up collection boxes in school, town hall, shop. See [marketing](https://github.com/Pixeldieb/Rabenregatta/tree/main/marketing).
 - [ ] Plan a **litter collection walk** as a material treasure hunt. See [Materials](05-Materials-Traffic-Light#2-litter-collection).
 - [ ] Ask local businesses for offcuts: carpenter, joinery, wine bar (corks), caf√© (clean cartons).
-- [ ] Publish the first announcement.
+- [ ] Publish the first announcement, **with all prizes and win conditions**. Every later announcement repeats them.
 - [ ] Hold **sponsor workshops** for concrete chicanes now. Concrete needs at least 4 weeks to cure.
 - [ ] Buy or borrow Euroboxes and tools. See [Eurobox system](06-Eurobox-System).
 
 ### 6 weeks before
 
 - [ ] Open registrations. See [registration form](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/registration-form.md).
-- [ ] **Publish the prize catalogue** with all win conditions, so builders can choose their goal.
 - [ ] Hold the first **build workshops**. See [Build workshops](10-Build-Workshops).
 - [ ] Build the tournament equipment. See [Tournament equipment](07-Tournament-Equipment).
 
@@ -67,7 +67,7 @@ One person can hold several roles.
 
 ### 1 week before
 
-- [ ] Close registrations. Make the heat plan. See [heat plan](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/heat-plan.md).
+- [ ] Print the [boat register](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/boat-register.md) (clusters of three) and get cloakroom tickets.
 - [ ] Brief all helpers.
 - [ ] Check the weather forecast. Decide on the rain plan 48 hours before.
 - [ ] Pack the boxes. See [packing lists](https://github.com/Pixeldieb/Rabenregatta/blob/main/checklists/eurobox-packing-lists.md).
