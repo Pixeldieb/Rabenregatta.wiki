@@ -8,6 +8,15 @@ In a village, word of mouth is your strongest channel. Marketing for Rabenregatt
 
 Everything else is detail. Always mention: **date, place, A4, reused materials, free for kids and teens, ice cream**.
 
+## Our look
+
+<p align="center">
+  <img src="https://github.com/Pixeldieb/Rabenregatta/raw/main/assets/images/events/kayna/kayna-banner.jpg" alt="Event banner of the Raben-Regatta at the forest pool in Kayna" width="100%">
+  <br><em>Our event banner: watercolour, paper boats, blue title, green label band.</em>
+</p>
+
+All posters, flyers, signs and banners follow the look of our event poster: watercolour, paper boats, blue title, green label band, lots of white space. Colours, fonts and files are in the [design guide](https://github.com/Pixeldieb/Rabenregatta/blob/main/assets/brand/README.md).
+
 ## Channels that work in villages
 
 | Channel | How | Template |

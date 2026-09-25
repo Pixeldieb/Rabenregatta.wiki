@@ -23,11 +23,17 @@ Start board → course with **sponsor chicanes** → finish board → catch net.
 
 Each sponsor sets up one themed chicane along the course. See [Sponsors and chicanes](14-Sponsors-and-Chicanes). Chicanes make the race exciting and unpredictable. A slow boat can overtake a fast one that gets caught in the leash curtain.
 
+<p align="center">
+  <img src="https://github.com/Pixeldieb/Rabenregatta/raw/main/assets/images/events/kayna/kayna-creek-sailboat.jpg" alt="A small boat with a blue sail floats down the creek under colourful bunting while a child follows it on the bank" width="440">
+  <br><em>Only the creek and the wind move the boats. Builders follow them along the bank.</em>
+</p>
+
 ## Heats
 
 - Boats race in **heats of three**, in the order of registration. The clusters in the [boat register](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/boat-register.md) are the heats.
 - Only **registered** boats are called.
-- **Every boat is timed.** The starter starts the stopwatch when the gate opens. A timekeeper at the finish calls out each boat's time, and the race office writes it down.
+- **Hand start.** The three builders kneel on the start board, hold their boats above the water and let them drop on the signal. Only dropping: no pushing, no throwing, no hands in the water.
+- **Every boat is timed.** The starter starts the stopwatch on the signal. A timekeeper at the finish calls out each boat's time, and the race office writes it down.
 - The **fastest time** wins the Fastest Raven prize. All times together decide other prizes too, like the Underdog (slowest boat to finish).
 
 **Optional final:** For a grand finale, let the three fastest boats race again at the end. Their final order decides places 1–3.
@@ -114,5 +120,10 @@ The Audience Raven is chosen with **reusable talers** (tokens) **in the gallery*
 Every boat gets a **certificate** with its name, ideally with the boat photo. See [certificate template](https://github.com/Pixeldieb/Rabenregatta/blob/main/templates/certificate.md).
 
 ## Commentary
+
+<p align="center">
+  <img src="https://github.com/Pixeldieb/Rabenregatta/raw/main/assets/images/events/kayna/kayna-commentator.jpg" alt="The commentator with a microphone stands on the creek bank under bunting, children and spectators around him" width="440">
+  <br><em>The commentator with a wireless microphone walks along the course and announces every boat by its name.</em>
+</p>
 
 A good commentator with a microphone turns a creek into a stadium. Introduce each boat **by its name** and each chicane with its sponsor. *"And here comes Cork Express, 23 wine corks, 412 grams, heading straight for the dog school's leash curtain!"*

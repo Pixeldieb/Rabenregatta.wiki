@@ -71,6 +71,11 @@ Be creative! The best chicanes tell a little story about the business.
 | Hairdresser | A "brush" of natural fibre string hanging into the water |
 | Village shop | A concrete shopping basket as an island |
 
+<p align="center">
+  <img src="https://github.com/Pixeldieb/Rabenregatta/raw/main/assets/images/events/kayna/kayna-boat-between-stones.jpg" alt="A small raft with a bamboo tube floats between two large stones in the creek" width="440">
+  <br><em>Two stones, one gap: natural stone makes a perfect chicane. It's inert and can go into the creek right away.</em>
+</p>
+
 **Best materials:** natural stone (granite, sandstone), fired clay bricks and clinker, untreated wood. They are inert, so they don't release anything into the water, and they can go in the creek right away.
 
 **Please avoid** old car tyres, rubber mats and anything that releases microplastics or other harmful substances. Also avoid loose straw or hay, which washes away.
@@ -104,6 +109,7 @@ This is a great way to create identification. The sponsor's team makes their own
 ## Recognition without a sponsor show
 
 - A **small wooden sign** at each chicane: *"Leash curtain, by [dog school]"*
+- **Sponsor bunting:** pennants with the sponsor's name, painted together at a workshop and hung along the course. Pretty, reusable, and much nicer than a banner
 - The commentator introduces each chicane before the first heat
 - Prize named after the sponsor; the sponsor hands it over
 - Photos of the chicane and the boats passing it go to the sponsor afterwards
